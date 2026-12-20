@@ -1,6 +1,10 @@
 {
   "short_name": "Splitly",
-  "name": "Splitly",
+  "name": "Splitly: split bills, not friendships",
+  "description": "Itemized bill splitting with discounts, service charge, per-person summaries, and minimal settle-up transfers.",
+  "id": "/splitly/",
+  "lang": "en",
+  "categories": ["finance", "utilities"],
   "icons": [
     {
       "src": "favicon.ico",
@@ -19,7 +23,9 @@
     }
   ],
   "start_url": ".",
+  "scope": ".",
   "display": "standalone",
+  "orientation": "portrait",
   "theme_color": "#5a8a5e",
-  "background_color": "#ffffff"
+  "background_color": "#f5f7f4"
 }
